@@ -1,6 +1,6 @@
 ![Generational Prompter Hero: neon coding robots, all eight Skill cards, and the xqc-skills install command](assets/hero.png)
 
-**Planned public install** (copyable command; available after the skill files are pushed and CLI discovery is verified):
+**Install the chaos** — this is copyable text, and the command has been tested against the public GitHub repository:
 
 ```bash
 npx skills add wxshen-dev/xqc-skills
@@ -32,7 +32,7 @@ Eight meme-inspired, portable [Agent Skills](https://agentskills.io/) for turnin
 
 ## Install
 
-The code block beneath the Hero is real selectable text. The command drawn **inside the artwork** and its copy icon are decorative. The [skills CLI](https://github.com/vercel-labs/skills) currently requires Node.js 22.20 or later. For a local preview now, copy a whole `skills/<name>/` directory, including `references/`, into a disposable project's host skill location (listed below). Confirm it appears in the host's skill list, then ask your coding agent to use it by name. For example:
+The code block beneath the Hero is real selectable text. The command drawn **inside the artwork** and its copy icon are decorative. The [skills CLI](https://github.com/vercel-labs/skills) currently requires Node.js 22.20 or later. The bare command above cloned this public repository and installed all eight Skills in a disposable Codex project with Node 22.20.0 and skills CLI 1.5.18. An explicit dual-host install also placed all eight into disposable Claude Code and Codex projects. For manual installation, copy a whole `skills/<name>/` directory, including `references/`, into the host skill location (listed below). Confirm it appears in the host's skill list, then ask your coding agent to use it by name. For example:
 
 ```text
 Use scold-them to review this PR. Then use make-no-mistakes to
@@ -41,7 +41,7 @@ verify the fixes. Do not claim tests passed unless you ran them.
 
 Written in the open Agent Skills format for Claude Code and Codex; other compatible agents may load the same instructions. No API keys, backend or additional runtime service are required by this repository. A host may still require its own login or model access.
 
-> **Preview status:** [`wxshen-dev/xqc-skills`](https://github.com/wxshen-dev/xqc-skills) has been created, but this command is not a verified live install until the Skill files are published and remote CLI discovery is tested. The skills CLI discovered and copied all eight Skills from this local tree into disposable Claude Code and Codex projects on Node 22.20.0; structural validation also passes. All 40 defined behavior cases have been run once in Codex CLI and met their expected outcomes. Claude Code discovered all eight local Skills and passed 19 selected cases; its other 21 cases were not run. Automatic triggering, successful native delegation and other-host compatibility remain unverified. The eight cards in the Hero are playful summaries; the linked Skill table below describes their real limits. See [evaluation status](evals/README.md).
+> **Launch status:** Remote CLI discovery and installation passed for all eight Skills; structural validation also passes. All 40 defined behavior cases have been run once in Codex CLI and met their expected outcomes. Claude Code discovered all eight local Skills and passed 19 selected cases; its other 21 cases were not run. Automatic triggering, successful native delegation and other-host compatibility remain unverified. The eight cards in the Hero are playful summaries; the linked Skill table below describes their real limits. See [evaluation status](evals/README.md).
 
 ## Unlock the skill tree
 

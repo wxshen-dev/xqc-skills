@@ -1,6 +1,6 @@
 ![完整 Hero：霓虹编程机器人、八个 Skill 卡片和安装命令](assets/hero.png)
 
-**计划中的公开安装命令**（下方是真正可选择、可复制的文字；Skill 文件推送且 CLI 发现验证后才可用）：
+**复制命令，召唤技能树。** 下方是真正可选择、可复制的安装命令，已从公开 GitHub 仓库实测：
 
 ```bash
 npx skills add wxshen-dev/xqc-skills
@@ -31,7 +31,7 @@ Claude 说做完了，前端说没有。Codex 说测试应该能过，测试说�
 
 ## 安装说明
 
-[`wxshen-dev/xqc-skills`](https://github.com/wxshen-dev/xqc-skills) 已创建，**还不是已验证可用的安装地址**；Skill 文件发布并完成远程 CLI 发现测试后才能确认该命令可用。该 [CLI 当前要求 Node.js 22.20 或更新版本](https://github.com/vercel-labs/skills)。本地源目录已在 Node 22.20.0 下经 skills CLI 识别，并把八个 Skill 全部复制安装到一次性 Claude Code 与 Codex 项目。现在也可把选中的整个 `skills/<name>/` 目录（包括 `references/`）手动复制到一次性测试项目：Claude Code 放在 `.claude/skills/<name>/`，Codex 放在 `.agents/skills/<name>/`，然后在客户端确认发现。Codex CLI 的 40 条定义用例各至少一次最终符合预期。Claude Code 已发现全部八个本地 Skill，19 条抽样用例最终通过，其余 21 条未运行；这不证明自动触发、原生代理委派成功或其他宿主兼容。详情见[评估状态](evals/README.md)及[英文 README](README.md)。
+[`wxshen-dev/xqc-skills`](https://github.com/wxshen-dev/xqc-skills) 已公开。在 Node 22.20.0、skills CLI 1.5.18 下，图下方的原样命令从 GitHub 克隆并在一次性 Codex 项目安装了八个 Skill；显式双宿主命令还把八个 Skill 分别安装到一次性 Claude Code 与 Codex 项目。该 [CLI 要求 Node.js 22.20 或更新版本](https://github.com/vercel-labs/skills)。手动安装时也可复制整个 `skills/<name>/` 目录（包括 `references/`）：Claude Code 放在 `.claude/skills/<name>/`，Codex 放在 `.agents/skills/<name>/`，然后在客户端确认发现。Codex CLI 的 40 条定义用例各至少一次最终符合预期。Claude Code 已发现全部八个本地 Skill，19 条抽样用例最终通过，其余 21 条未运行；这不证明自动触发、原生代理委派成功或其他宿主兼容。详情见[评估状态](evals/README.md)及[英文 README](README.md)。
 
 首图使用用户提供的完整机器人海报，保留八个 Skill 卡片及霓虹风格，没有真人肖像或 Pepe。中下方 OPEN SOURCE 徽章含 GitHub 风格猫形图标，顶部及右侧状态屏、底部出现 xQc、Claude、Codex、Cursor、GPT 等文字名称。图片中的代理状态板、复制图标与安装命令是示意画面，真正可复制的命令在图下方；卡片文案是玩梗概述，实际边界以链接的 Skill 为准。本项目与 xQc 或 AI 厂商无关联。
 

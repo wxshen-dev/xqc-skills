@@ -177,7 +177,7 @@ Run the optional dependency-free structural check from the repository root:
 python evals/validate.py
 ```
 
-Structural validation does not establish model behavior or host compatibility. The behavior cases are test definitions, not 40 passing model tests.
+The structural check validates file layout and links. Actual Codex and Claude Code behavior results, including untested capabilities, are recorded in [evaluation status](evals/README.md).
 
 </details>
 
@@ -190,4 +190,4 @@ Found a new xQc coding meme? Turn it into an engineering ability. Bring the sour
 
 ---
 
-<sub>Unofficial fan-made project inspired by xQc coding memes. Not affiliated with or endorsed by xQc or any AI vendor. The Hero is artwork; actual Skill behavior and test evidence are documented below. See the <a href="LICENSE">MIT license</a> and <a href="docs/MEME_ORIGINS.md">source notes</a>.</sub>
+<sub>Unofficial fan-made project inspired by xQc coding memes. Not affiliated with or endorsed by xQc or any AI vendor. The Hero is artwork; actual Skill behavior and test evidence are in the linked Skills and <a href="evals/README.md">evaluation status</a>. See the <a href="LICENSE">MIT license</a> and <a href="docs/MEME_ORIGINS.md">source notes</a>.</sub>

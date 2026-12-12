@@ -31,8 +31,8 @@ Claude 说做完了，前端说没有。Codex 说测试应该能过，测试说�
 
 ## 安装说明
 
-[`wxshen-dev/xqc-skills`](https://github.com/wxshen-dev/xqc-skills) 已公开。在 Node 22.20.0、skills CLI 1.5.18 下，图下方的原样命令从 GitHub 克隆并在一次性 Codex 项目安装了八个 Skill；显式双宿主命令还把八个 Skill 分别安装到一次性 Claude Code 与 Codex 项目。该 [CLI 要求 Node.js 22.20 或更新版本](https://github.com/vercel-labs/skills)。手动安装时也可复制整个 `skills/<name>/` 目录（包括 `references/`）：Claude Code 放在 `.claude/skills/<name>/`，Codex 放在 `.agents/skills/<name>/`，然后在客户端确认发现。Codex CLI 的 40 条定义用例各至少一次最终符合预期。Claude Code 已发现全部八个本地 Skill，19 条抽样用例最终通过，其余 21 条未运行；这不证明自动触发、原生代理委派成功或其他宿主兼容。详情见[评估状态](evals/README.md)及[英文 README](README.md)。
+在项目目录运行图下方的命令，即可通过 [skills CLI](https://github.com/vercel-labs/skills) 安装八个 Skill；CLI 要求 Node.js 22.20 或更新版本。也可以手动复制整个 `skills/<name>/` 目录（包括 `references/`）：Claude Code 放在 `.claude/skills/<name>/`，Codex 放在 `.agents/skills/<name>/`。
 
-首图使用用户提供的完整机器人海报，保留八个 Skill 卡片及霓虹风格，没有真人肖像或 Pepe。中下方 OPEN SOURCE 徽章含 GitHub 风格猫形图标，顶部及右侧状态屏、底部出现 xQc、Claude、Codex、Cursor、GPT 等文字名称。图片中的代理状态板、复制图标与安装命令是示意画面，真正可复制的命令在图下方；卡片文案是玩梗概述，实际边界以链接的 Skill 为准。本项目与 xQc 或 AI 厂商无关联。
+公开安装命令已从 GitHub 实测，八个 Skill 均成功安装到一次性测试项目。Codex 的 40/40 条定义用例最终符合预期；Claude Code 的 19 条抽样用例最终通过，其余 21 条未运行。具体证据与能力边界见[评估状态](evals/README.md)。海报卡片是玩梗概述，各 Skill 的实际用法以链接的文档为准。本项目与 xQc 或各 AI 厂商无关联。
 
 热梗来源见 [MEME_ORIGINS](docs/MEME_ORIGINS.md)，贡献规范见 [AGENTS.md](AGENTS.md)，评估见 [evals](evals/README.md)。

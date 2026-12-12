@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — Unreleased
+## 0.1.0 — 2026-12-12
 
 - Eight portable instruction-only skills with meme-themed references.
 - Reworked English and Chinese README with a meme-first launch narrative, practical examples and the user-specified target owner `wxshen-dev`.
@@ -10,3 +10,4 @@
 - Added skeptical review and technical decision support; moved the rageprompt reference to NOT-WHAT-I-MEANT.md.
 - All forty defined behavior cases (40/40) were run in Codex CLI and met their expected outcomes; the updated `swarm-it-05` was rerun after a Claude no-tools failure exposed an edge case. Claude Code 2.1.346 discovered all eight project-local Skills and passed 19 selected cases plus one two-Skill combo. The skills CLI discovered and installed all eight from GitHub: the exact bare README command passed in a disposable Codex project, and explicit dual-host installation passed for Claude Code and Codex. Earlier failed Claude no-tools attempts are documented; its other 21 cases, automatic triggering and successful native delegation remain unverified.
 - Owner confirmed MIT licensing with `wxshen-dev` on the copyright line before first publication.
+- Removed pre-publication wording from both README files after the GitHub install and Hero display checks.

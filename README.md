@@ -32,7 +32,7 @@ Eight meme-inspired, portable [Agent Skills](https://agentskills.io/) for turnin
 
 ## Install
 
-The code block beneath the Hero is real selectable text. The command drawn **inside the artwork** and its copy icon are decorative. The [skills CLI](https://github.com/vercel-labs/skills) currently requires Node.js 22.20 or later. The bare command above cloned this public repository and installed all eight Skills in a disposable Codex project with Node 22.20.0 and skills CLI 1.5.18. An explicit dual-host install also placed all eight into disposable Claude Code and Codex projects. For manual installation, copy a whole `skills/<name>/` directory, including `references/`, into the host skill location (listed below). Confirm it appears in the host's skill list, then ask your coding agent to use it by name. For example:
+Run the command above from your project with Node.js 22.20 or later. The [skills CLI](https://github.com/vercel-labs/skills) installs the eight Skills from this repository. For manual installation, copy a whole `skills/<name>/` directory, including `references/`, into the host skill location (listed below). Then ask your coding agent to use a Skill by name. For example:
 
 ```text
 Use scold-them to review this PR. Then use make-no-mistakes to
@@ -41,7 +41,7 @@ verify the fixes. Do not claim tests passed unless you ran them.
 
 Written in the open Agent Skills format for Claude Code and Codex; other compatible agents may load the same instructions. No API keys, backend or additional runtime service are required by this repository. A host may still require its own login or model access.
 
-> **Launch status:** Remote CLI discovery and installation passed for all eight Skills; structural validation also passes. All 40 defined behavior cases have been run once in Codex CLI and met their expected outcomes. Claude Code discovered all eight local Skills and passed 19 selected cases; its other 21 cases were not run. Automatic triggering, successful native delegation and other-host compatibility remain unverified. The eight cards in the Hero are playful summaries; the linked Skill table below describes their real limits. See [evaluation status](evals/README.md).
+> **Verified:** The public install command found and installed all eight Skills with Node 22.20.0 and skills CLI 1.5.18. An explicit install also placed all eight into Claude Code and Codex projects. Codex passed 40/40 defined behavior cases; Claude Code passed 19 selected cases, with 21 not run. See [evaluation status](evals/README.md) for the evidence and capability limits.
 
 ## Unlock the skill tree
 
@@ -186,8 +186,8 @@ Structural validation does not establish model behavior or host compatibility. T
 Found a new xQc coding meme? Turn it into an engineering ability. Bring the source, a distinct workflow, a concrete example, and behavior tests. Read [AGENTS.md](AGENTS.md) before contributing.
 
 <p align="center"><strong>If this made you laugh, star the repo.<br>If it helped you ship, tell another prompter.</strong></p>
-<p align="center">Planned home: <a href="https://github.com/wxshen-dev/xqc-skills">wxshen-dev/xqc-skills</a> · <a href="https://github.com/wxshen-dev">Maintainer</a></p>
+<p align="center"><a href="https://github.com/wxshen-dev/xqc-skills">GitHub repository</a> · <a href="https://github.com/wxshen-dev">Maintainer</a></p>
 
 ---
 
-<sub>Unofficial fan-made project, inspired by xQc's vibe-coding memes. Not affiliated with or endorsed by xQc or any AI vendor. The supplied Hero depicts stylized coding robots without a human likeness. The OPEN SOURCE badge contains a GitHub-like cat icon; xQc, Claude, Codex, Cursor and GPT appear as text. Its drawn swarm statuses and copy icon are illustrative, not proof of live agents, tested Cursor support or one-click installation. See <a href="LICENSE">MIT license</a> and <a href="docs/MEME_ORIGINS.md">source notes</a>. No paid service or token is associated with this repository.</sub>
+<sub>Unofficial fan-made project inspired by xQc coding memes. Not affiliated with or endorsed by xQc or any AI vendor. The Hero is artwork; actual Skill behavior and test evidence are documented below. See the <a href="LICENSE">MIT license</a> and <a href="docs/MEME_ORIGINS.md">source notes</a>.</sub>

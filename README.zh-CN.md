@@ -35,4 +35,10 @@ Claude 说做完了，前端说没有。Codex 说测试应该能过，测试说�
 
 公开安装命令已从 GitHub 实测，八个 Skill 均成功安装到一次性测试项目。Codex 的 40/40 条定义用例最终符合预期；Claude Code 的 19 条抽样用例最终通过，其余 21 条未运行。具体证据与能力边界见[评估状态](evals/README.md)。海报卡片是玩梗概述，各 Skill 的实际用法以链接的文档为准。本项目与 xQc 或各 AI 厂商无关联。
 
+## Day 3：蜂群成立了工会
+
+Claude 给 Codex 新同事解释什么叫 swarm；几十个 Agent 同时上工，电脑先下班。盲测战利品箱，换了 CEO，旧 CEO 还得亲自办理交接。然后新老板连通知音量都调不好。
+
+灵感来自 [Binkg 的 Day 3 greentext](https://x.com/dummerspast39/status/2131718074302640347)；[英文 README 有独立的 greentext 栏目](README.md#day-3-the-swarm-unionized)。这场 AI 公司管理大戏还解锁了四个工程技能：[swarm-it](skills/swarm-it/SKILL.md) 控制任务拆分、[save-the-ocean](skills/save-the-ocean/SKILL.md) 控制并发、[make-no-mistakes](skills/make-no-mistakes/SKILL.md) 查证据、[fire-yourself](skills/fire-yourself/SKILL.md) 做交接。
+
 热梗来源见 [MEME_ORIGINS](docs/MEME_ORIGINS.md)，贡献规范见 [AGENTS.md](AGENTS.md)，评估见 [evals](evals/README.md)。

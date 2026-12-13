@@ -13,7 +13,7 @@ npx skills add wxshen-dev/xqc-skills
 <p align="center"><strong>The most unhinged software engineering methodology on the internet.</strong></p>
 <p align="center">xQc memes. Actual Agent Skills. Questionable management style.</p>
 <p align="center">
-  <a href="#install">Install</a> · <a href="#unlock-the-skill-tree">Skill Tree</a> · <a href="#the-generational-combo">Combo</a> · <a href="docs/MEME_ORIGINS.md">The Lore</a> · <a href="README.zh-CN.md">中文</a>
+  <a href="#install">Install</a> · <a href="#unlock-the-skill-tree">Skill Tree</a> · <a href="#day-3-the-swarm-unionized">Day 3 Lore</a> · <a href="#the-generational-combo">Combo</a> · <a href="docs/MEME_ORIGINS.md">Sources</a> · <a href="README.zh-CN.md">中文</a>
 </p>
 
 > **SWARM IT. SCOLD THEM. MAKE NO MISTAKES.**
@@ -58,7 +58,36 @@ Written in the open Agent Skills format for Claude Code and Codex; other compati
 | 🔄 [**FIRE YOURSELF**](skills/fire-yourself/SKILL.md) | “Don't talk to me. Talk to him.” | Create a safe, evidence-based handoff between agents, sessions or models. No secrets, no silent switching. |
 | 🌊 [**SAVE THE OCEAN**](skills/save-the-ocean/SKILL.md) | “I have a civilian computer.” | Limit concurrency, retries and unnecessary work; report resource usage only when measured. |
 
-The phrases above are **example invocations and meme-inspired copy**, not a list of verified verbatim xQc quotes. See [the lore](docs/MEME_ORIGINS.md) for source classifications.
+The phrases above are **example invocations and meme-inspired copy**. For the internet archaeology, see [the source notes](docs/MEME_ORIGINS.md).
+
+## Day 3: the swarm unionized
+
+The Roblox coding saga, as told by [Binkg's Day 3 greentext](https://x.com/dummerspast39/status/2131718074302640347). Here is our version of the chaos:
+
+```text
+> day 3 of building a Roblox game with AI
+> Claude briefs the new Codex crew on the sacred word: swarm
+> check the roster: dozens of agents, one job to put arms on 75 guards
+> "PAUSE PAUSE PAUSE IT"
+> the PC leaves the meeting
+> promise to use fewer agents; immediately assign more work to the swarm
+
+> ask whether the spare PCs downstairs can boost the main one
+> discover the Blender jobs are already running on your own machine
+> invent remote computing: "almost like a cloud"
+> pit two generators against each other in a blind loot-box audition
+> the challenger wins the boxes and then gets promoted to CEO
+> ask the previous CEO to arrange its own handoff
+> "this is way above my pay grade"
+> the wrong voice answers: "NO NOT YOU"
+
+> the new boss cannot turn down a notification sound
+> the old boss suddenly looks like a close friend
+> an ocean-sized swarm; a very small finished checklist
+> roll the outro before QA
+```
+
+**Unlocks from the incident:** [SWARM IT](skills/swarm-it/SKILL.md) to divide useful work, [SAVE THE OCEAN](skills/save-the-ocean/SKILL.md) to bound the swarm, [MAKE NO MISTAKES](skills/make-no-mistakes/SKILL.md) to demand receipts, and [FIRE YOURSELF](skills/fire-yourself/SKILL.md) for an actual handoff. [Read the full community greentext](https://x.com/dummerspast39/status/2131718074302640347) and [source notes](docs/MEME_ORIGINS.md).
 
 ## The generational combo
 

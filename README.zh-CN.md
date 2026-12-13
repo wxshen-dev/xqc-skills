@@ -1,44 +1,56 @@
-![完整 Hero：霓虹编程机器人、八个 Skill 卡片和安装命令](assets/hero.png)
+# xqc-skills
 
-**复制命令，召唤技能树。** 下方是真正可选择、可复制的安装命令，已从公开 GitHub 仓库实测：
+**Built with rage, not code.**
+
+> **SWARM IT. SCOLD THEM. MAKE NO MISTAKES.**
+
+你只让 Claude 修一个问题，它成立了一家公司；Codex 升任 CEO；问题还在。
+
+八个受 xQc 热梗启发的 [Agent Skills](https://agentskills.io/)。喊出梗，让 Agent 真正领到活儿。
+
+## 安装
 
 ```bash
 npx skills add wxshen-dev/xqc-skills
 ```
 
-# Generational Prompter / xqc-skills
+在你的项目里运行，然后试试：
 
-**Built with rage, not code.**
+```text
+用 swarm-it 处理这个功能。把能独立完成的工作拆开，
+控制并发，最后整合改动。
+```
 
-**SWARM IT. SCOLD THEM. MAKE NO MISTAKES.**
+[English](README.md) · [Day 3 整活儿](#day-3蜂群成立了工会) · [热梗来源](docs/MEME_ORIGINS.md)
 
-Claude 说做完了，前端说没有。Codex 说测试应该能过，测试说不知道。
+## 解锁技能树
 
-别再只会喊 MAKE NO MISTAKES 了，解锁八个技能，把梗变成真正的工程工作流。
+| 你喊什么 | Skill | Agent 干什么 |
+| --- | --- | --- |
+| **SWARM IT** | [swarm-it](skills/swarm-it/SKILL.md) | 拆分独立任务、协调 Agent、整合成果。 |
+| **SCOLD THEM** | [scold-them](skills/scold-them/SKILL.md) | 审查代码，找出有证据的问题。 |
+| **MAKE NO MISTAKES** | [make-no-mistakes](skills/make-no-mistakes/SKILL.md) | 对照需求检查结果，讲清检查过什么。 |
+| **MEGA COOK** | [mega-cook](skills/mega-cook/SKILL.md) | 把做出来的东西继续打磨。 |
+| **RAGEPROMPT** | [rageprompt](skills/rageprompt/SKILL.md) | 把一通输出整理成能执行的规格。 |
+| **ABOVE MY PAYGRADE** | [above-my-paygrade](skills/above-my-paygrade/SKILL.md) | 解释难题和取舍，给出建议。 |
+| **FIRE YOURSELF** | [fire-yourself](skills/fire-yourself/SKILL.md) | 把工作清楚地交给下一个 Agent 或会话。 |
+| **SAVE THE OCEAN** | [save-the-ocean](skills/save-the-ocean/SKILL.md) | 别让蜂群吃光电脑和预算。 |
 
-非官方粉丝开源项目，与 xQc 或各 AI 厂商无关联。所有 Skill 均使用标准 `SKILL.md`，没有运行时依赖、后端或安装脚本。
-
-| Skill | 功能 |
-| --- | --- |
-| [make-no-mistakes](skills/make-no-mistakes/SKILL.md) | 用可观察证据验收，不宣称未执行测试通过 |
-| [swarm-it](skills/swarm-it/SKILL.md) | 有界任务拆分、并行执行与集成；无原生工具则串行 |
-| [mega-cook](skills/mega-cook/SKILL.md) | 有目标地提升实现质量，避免过度工程化 |
-| [fire-yourself](skills/fire-yourself/SKILL.md) | 安全的跨模型/跨会话交接 |
-| [rageprompt](skills/rageprompt/SKILL.md) | 把口语化、矛盾需求整理成可执行规格 |
-| [save-the-ocean](skills/save-the-ocean/SKILL.md) | 控制并发、重复操作和资源消耗 |
-| [scold-them](skills/scold-them/SKILL.md) | 主动挑刺，寻找有证据的缺陷、偷工减料和未满足要求；默认只审查 |
-| [above-my-paygrade](skills/above-my-paygrade/SKILL.md) | 技术选型和复杂决策，用通俗语言解释建议、成本和取舍 |
-
-## 安装说明
-
-在项目目录运行图下方的命令，即可通过 [skills CLI](https://github.com/vercel-labs/skills) 安装八个 Skill；CLI 要求 Node.js 22.20 或更新版本。也可以手动复制整个 `skills/<name>/` 目录（包括 `references/`）：Claude Code 放在 `.claude/skills/<name>/`，Codex 放在 `.agents/skills/<name>/`。
-
-公开安装命令已从 GitHub 实测，八个 Skill 均成功安装到一次性测试项目。Codex 的 40/40 条定义用例最终符合预期；Claude Code 的 19 条抽样用例最终通过，其余 21 条未运行。具体证据与能力边界见[评估状态](evals/README.md)。海报卡片是玩梗概述，各 Skill 的实际用法以链接的文档为准。本项目与 xQc 或各 AI 厂商无关联。
+先挑一个用，场面失控时再连招。[查看完整技能目录](docs/SKILL_CATALOG.md)。
 
 ## Day 3：蜂群成立了工会
 
 Claude 给 Codex 新同事解释什么叫 swarm；几十个 Agent 同时上工，电脑先下班。盲测战利品箱，换了 CEO，旧 CEO 还得亲自办理交接。然后新老板连通知音量都调不好。
 
-灵感来自 [Binkg 的 Day 3 greentext](https://x.com/dummerspast39/status/2131718074302640347)；[英文 README 有独立的 greentext 栏目](README.md#day-3-the-swarm-unionized)。这场 AI 公司管理大戏还解锁了四个工程技能：[swarm-it](skills/swarm-it/SKILL.md) 控制任务拆分、[save-the-ocean](skills/save-the-ocean/SKILL.md) 控制并发、[make-no-mistakes](skills/make-no-mistakes/SKILL.md) 查证据、[fire-yourself](skills/fire-yourself/SKILL.md) 做交接。
+灵感来自 [Binkg 的 Day 3 greentext](https://x.com/dummerspast39/status/2131718074302640347)。[英文版整活儿全文](README.md#day-3-the-swarm-unionized)。
 
-热梗来源见 [MEME_ORIGINS](docs/MEME_ORIGINS.md)，贡献规范见 [AGENTS.md](AGENTS.md)，评估见 [evals](evals/README.md)。
+<details>
+<summary>手动安装</summary>
+
+把完整的 `skills/<name>/` 文件夹（包括 `references/`）复制到 Claude Code 项目的 `.claude/skills/`，或 Codex 项目的 `.agents/skills/`，然后点名让 Agent 使用该 Skill。
+
+</details>
+
+---
+
+<sub>受 xQc 编程热梗启发的非官方粉丝项目，与 xQc 或任何 AI 厂商无关联。[MIT 许可证](LICENSE) · [热梗来源](docs/MEME_ORIGINS.md)</sub>

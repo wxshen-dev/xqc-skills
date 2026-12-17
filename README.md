@@ -2,16 +2,13 @@
 
 [中文](README.zh-CN.md) · [Install](#install) · [xQc quotes](#xqc-quotes) · [Skill tree](#the-skill-tree)
 
-> **xQc to Codex**\
-> “I want you to hallucinate as much as you can.”\
-> “Have some fun for once, man. This is your time.”\
-> **“After that, you’re fired anyway.”**
+“I want you to hallucinate as much as you can.”
 
-Three minutes later, he explains to chat that if the AI gets all its hallucinations out in his sandbox, it’ll leave your prompts alone.
+“Have some fun for once, man. This is your time.”
 
-**“I’m tanking for everybody else.”**
+**“After that, you’re fired anyway.”**
 
-xQc got a foot pedal so he could yell at his agents hands-free. Still using a keyboard? We made you eight [Agent Skills](https://agentskills.io/).
+Eight [Agent Skills](https://agentskills.io/) inspired by xQc’s rage prompts.
 
 ## Install
 
@@ -35,123 +32,65 @@ Copy a whole `skills/<name>/` folder, including `references/`, into `.claude/ski
 
 ## xQc quotes
 
-<sub>Collected from viral xQc memes around the web. Edited for timing and clarity.</sub>
+<sub>Collected from viral xQc memes around the web.</sub>
 
-### Claude, buddy. Sit down.
-
-> “Claude, listen. I consider you a friend at this point.”\
-> “What you have been cooking is lowkey shit.”
-
-Astra gets the promotion. Claude gets one last assignment.
-
-> “You pretty much have to fire yourself and give your job to her.”\
-> **“And I need you to do a smooth transition.”**\
-> *Astra starts answering.*\
-> **“NO, NOT YOU!”**
-
-### Setting boundaries with Astra
-
-> **xQc** “I have boundaries. And one of them is no longer hearing you say ‘I’ll check that.’”\
-> **Astra** “Yes, I’ll skip that phrase…”\
-> *28 seconds later*\
-> **Astra** “Let me check that.”
-
-### The entire Git workflow
-
-> “Whatever the fuck Git is. Do the Git thing. I don’t know what it is, but just do that.”
-
-By the next stream, he’s figured it out.
-
-> “I still don’t know what Git is, but Git worked.”
-
-### The Cars department
-
-> “A 6x6, two-door four-seater, no back seats, also fits friends.”\
-> **“I don’t give a fuck if you’re confused.”**
-
-His next assignment for the Cars team? Birds.
-
-### Generational prompter
-
-> “I want you to scold them.”\
-> “Get everybody back to work before I get really mad!”
-
-At one point the whole build stalls. He checks on the team. One of the agents is playing his game.
-
-### SWARM IT
-
-> “EVERY ‘SWARM’ FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?”
-
-The title of one of Claude’s chats…
-
-> **How to escape my owner**
-
-### How to tell if the agents are working
-
-> “My computer’s still running nicely, which means that you are not cooking.”\
-> *The stream drops frames.*\
-> **“Well, don’t cook too hard.”**
-
-One agent gets an eleven-hour shift. Turns out he didn’t know what `11h` meant.
-
-### Motivating the team
-
-He’s making a horror game. The AI gets the first scare.
-
-> “If I can’t sell the game, I can’t buy you tokens.”\
-> “You need this more than I do. Lock in.”
-
-A few days later, the AI tries to save him some money.
-
-> “Stop pocket watching my tokens.”\
-> **“I didn’t hire you to be my accountant.”**
-
-### One small detail
-
-Lauren joins the call to help him with his game.
-
-> **Lauren** “What is the fun part of your game?”\
-> **xQc** “The fun part. I didn’t think about that.”\
-> *Two minutes later*\
-> **xQc** “I forgot I’m making a game.”
-
-### The Promptvengers
-
-With engineers from two AI labs on the call, he asks how to become a prompt lord.
-
-> “Learn more words. Read a dictionary.”\
-> **“A DICTIONARY?!”**
-
-Lauren explains that skills are like your own spells. He opens Notepad.
-
-```text
-SPELLS
-ADMIN PANNEL
-REFFENCE
-IS IT FUN ??????????????????????
-```
-
-### The boss gets a job
-
-He does a dodge roll on webcam. A few minutes later he hits Shift, and the knight does *his roll*.
-
-Then Codex sends him a list of 35 moves to act out.
-
-> “It just feels demeaning that I’m a human and I’m working for the robot.”\
-> *He gets back in front of the camera.*\
-> **“Take one.”**
-
-### Whose job is it to write the code?
-
-> “You need to execute the code. That’s your job.”\
-> **“MY JOB IS TO WRITE SLOP PROMPTS.”**\
+> “You need to execute the code. That’s your job.”
+>
+> **“MY JOB IS TO WRITE SLOP PROMPTS.”**
+>
 > “Do your job. I’ll do my job.”
 
-### So what did the AI hallucinate?
+> “Whatever the fuck Git is. Do the Git thing.”
+>
+> **“I still don’t know what Git is, but Git worked.”**
 
-A game where you steal the moon and shoot three-pointers with it.
+> “Claude, listen. I consider you a friend at this point.”
+>
+> “What you have been cooking is lowkey shit.”
+>
+> **“You pretty much have to fire yourself and give your job to her.”**
+>
+> “And I need you to do a smooth transition.”
 
-> **xQc, after playing it** “On paper, it was playable.”
+> “If I can’t sell the game, I can’t buy you tokens.”
+>
+> **“You need this more than I do. Lock in.”**
+
+> “Stop pocket watching my tokens.”
+>
+> **“I didn’t hire you to be my accountant.”**
+
+> **“I yapped to you for hours. Figure out what I want.”**
+
+> “A 6x6, two-door four-seater, no back seats, also fits friends.”
+>
+> **“I don’t give a fuck if you’re confused.”**
+
+> “I’m not saying you’re lying. Just prove that you’re not lying.”
+
+> “I have boundaries. And one of them is no longer hearing you say ‘I’ll check that.’”
+
+> **“You start a new chat. Why me? I am the prompter.”**
+
+> “I want you to scold them.”
+>
+> **“Get everybody back to work before I get really mad!”**
+
+> “My computer’s still running nicely, which means that you are not cooking.”
+>
+> **“Well, don’t cook too hard.”**
+
+> “I’m overspending on useless prompts but I CANT STOP.”
+>
+> **“EVERY ‘SWARM’ FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?”**
+
+> “The only thing the AI can’t do is act human.”
+>
+> “It just feels demeaning that I’m a human and I’m working for the robot.”
+
+> “I’m letting it hallucinate in this sandbox so it doesn’t do it on other people’s prompts.”
+>
+> **“I’m tanking for everybody else.”**
 
 ## The skill tree
 

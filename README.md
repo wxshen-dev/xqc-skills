@@ -8,7 +8,7 @@ You asked for one fix. Claude founded a company. Codex got promoted to CEO. The 
 
 Eight xQc-inspired [Agent Skills](https://agentskills.io/) for coding agents. Yell the meme; give the agent an actual job.
 
-[中文](README.zh-CN.md) · [Quotes](#xqc-quotes) · [Day 3 lore](#day-3-the-swarm-unionized) · [Meme sources](docs/MEME_ORIGINS.md)
+[中文](README.zh-CN.md) · [Quotes](#xqc-quotes) · [Meme sources](docs/MEME_ORIGINS.md)
 
 ## Install
 
@@ -42,97 +42,80 @@ Pick one. Combine them when the chaos calls for it. [Browse all eight](docs/SKIL
 
 <sub>Collected from around the web · [中文意译](README.zh-CN.md#xqc-语录合集)</sub>
 
-### Art direction
+### Generational prompter
 
-> “Make the water watery.”\
-> “I want the fish to go gulp.”\
-> “I want the lasers to be more lasery.”\
-> “Remove the gun mechanic entirely.”
+> “Start mass swarming other chats for car designers.”\
+> “Okay, about the blueprints. Forget about that. Overcooked. Overcooked.”\
+> “I want you to scold them.”\
+> **“Get everybody back to work before I get really mad!”**
 
-### The job description
+### The dodge roll
+
+> “I’m gonna send you a video of what the roll should look like and you do that.”\
+> “The only thing the AI can’t do is act human.”\
+> “It’s glorious, brother!”\
+> “I’m working for the robot.”
+
+### Who writes the code?
+
+> “You need to execute the code. That’s your job.”\
+> **“MY JOB IS TO WRITE SLOP PROMPTS.”**\
+> “Do your job. I’ll do my job.”
+
+### Swarm it
 
 > “Zero knowledge, Zero lines of code.”\
-> “I’m the spellcaster and you’re the book.”\
-> “Why me? I am the prompter. You start a new chat.”\
-> “I still don’t know what Git is, but Git worked.”
+> “SWARM IT.”\
+> “MAKE NO MISTAKES.”\
+> “I’m overspending on useless prompts but I CANT STOP.”\
+> “EVERY ‘SWARM’ FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?”
 
-### Writing the spec
+### The token economy
 
-> “I’m looking for a miracle.”\
-> “I yapped to you for hours. Figure out what I want.”\
-> “Swarm, hallucinate, and have some fun for once.”\
-> “After that, you’re fired anyway.”
+> “Tibo loaded the tokens up. Maxed out.”\
+> “Since we’re juiced up, can we crank it up a notch?”\
+> “If I can’t sell the game, I can’t buy you tokens.”\
+> “You need this more than I do. Lock in.”
 
-### Hiring spree
+### Dozens of agents to put arms on 75 guards
 
-> “Swarm it.”\
-> “Super duper swarm.”\
-> “Zerg it, swarm it, cook it.”\
-> “Where is the Zerg? Four agents.”
+> “PAUSE PAUSE PAUSE IT!”\
+> “Let’s swarm a little bit less, maybe.”\
+> “Also, just swarm everything that we’re doing.”
 
-### Performance reviews
+### Reinventing the cloud
 
-> “Yo, car guys, I heard you guys were on break.”\
-> “I want you to scold them.”\
-> “You’re fired. No, you’re rehired. Sorry.”\
-> “For now, everybody’s fired.”
+> “I have more PCs downstairs.”\
+> “We need a data center, chat.”\
+> “What if I had those things run somewhere else and it runs the results back to main…”\
+> “Almost like a cloud.”
 
-### The handoff
+### The loot box blind test
 
-> “The Avengers are now assembled.”\
+> “I’m not saying you’re lying. Just prove that you’re not lying…”\
+> “I do owe you an apology. I wasn’t familiar with your game.”\
+> “I said I liked it. I lied just to see and test you.”\
+> “The Avengers are now assembled.”
+
+### Claude trains its replacement
+
 > “This is way above my pay grade.”\
 > “Don’t talk to me. Talk to him.”\
-> “When I come back, this better be fixed.”
+> “NO, NOT YOU!”\
+> “Sorry, Maple. I’m talking to Claude.”
 
-### Frame rate
+### One more check
 
-> “I have the tokens. I have the power.”\
-> “My computer’s still running nicely, which means that you are not cooking.”\
-> “Well, don’t cook too hard.”\
-> “Yeah, I lost frames.”
+> **xQc** “I have boundaries. And one of them is no longer hearing you say, ‘I’ll check that.’”\
+> *A minute later*\
+> **Astra** “I’ll check that.”\
+> **xQc** “No, no, no. You don’t have to check anything. I was talking to myself.”
 
-### Motion capture
+### Creative freedom
 
-> “I will do all of them.”\
-> “I’m not doing all that.”\
-> “I’m working for the robot.”\
-> “Okay, I’ll do them.”
-
-### Playtesting
-
-> “The fun part? I didn’t think about that.”\
-> “I forgot I’m making a game.”\
-> “On paper, it was playable.”\
-> “I think maybe I’m just bad at the game. Rematch.”
-
-## Day 3: the swarm unionized
-
-The Roblox coding saga, as told by [Binkg's Day 3 greentext](https://x.com/dummerspast39/status/2131718074302640347). Here is our version of the chaos:
-
-```text
-> day 3 of building a Roblox game with AI
-> Claude briefs the new Codex crew on the sacred word: swarm
-> check the roster: dozens of agents, one job to put arms on 75 guards
-> "PAUSE PAUSE PAUSE IT"
-> the PC leaves the meeting
-> promise to use fewer agents; immediately assign more work to the swarm
-
-> ask whether the spare PCs downstairs can boost the main one
-> discover the Blender jobs are already running on your own machine
-> invent remote computing: "almost like a cloud"
-> pit two generators against each other in a blind loot-box audition
-> the challenger wins the boxes and then gets promoted to CEO
-> ask the previous CEO to arrange its own handoff
-> "this is way above my pay grade"
-> the wrong voice answers: "NO NOT YOU"
-
-> the new boss cannot turn down a notification sound
-> the old boss suddenly looks like a close friend
-> an ocean-sized swarm; a very small finished checklist
-> roll the outro before QA
-```
-
-[Read the full greentext](https://x.com/dummerspast39/status/2131718074302640347).
+> “Swarm, hallucinate and have some fun for once, man.”\
+> “This is your time.”\
+> “After that, you’re fired anyway.”
 
 <details>
 <summary>Manual install and other agents</summary>

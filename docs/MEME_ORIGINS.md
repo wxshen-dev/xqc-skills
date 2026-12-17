@@ -37,7 +37,7 @@ Research snapshot: December 12, 2026 (Pacific time). This ledger credits the com
 | YOU FIGURE IT OUT | Project-created generic decision label | No quote claim | Supporting reference for above-my-paygrade |
 | CIVILIAN COMPUTER | Project-created label inspired by resource concerns | S1 thematic inspiration only | Supporting reference |
 | Built with rage, not code. | User-specified project branding; not attributed to xQc | Original slogan selected by the project owner; no quote claim | English and Chinese README |
-| Day 3: the swarm unionized | Project-written retelling of a community meme | Inspired by S9, attributed to Binkg | English and Chinese README lore sections |
+| Day 3 dialogue | Community retelling of the Roblox stream | Binkg’s greentext (S9) mixes narration and reported dialogue | Selected lines in the English and Chinese README quote collections |
 
 ## Backlog: not public quote claims
 

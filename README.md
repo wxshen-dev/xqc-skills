@@ -1,14 +1,17 @@
 # xqc-skills
 
-**Built with rage, not code.**
+[中文](README.zh-CN.md) · [Install](#install) · [xQc quotes](#xqc-quotes) · [Skill tree](#the-skill-tree)
 
-> **SWARM IT. SCOLD THEM. MAKE NO MISTAKES.**
+> **xQc to Codex**\
+> “I want you to hallucinate as much as you can.”\
+> “Have some fun for once, man. This is your time.”\
+> **“After that, you’re fired anyway.”**
 
-You asked for one fix. Claude founded a company. Codex got promoted to CEO. The fix is still pending.
+Three minutes later, he explains to chat that if the AI gets all its hallucinations out in his sandbox, it’ll leave your prompts alone.
 
-Eight xQc-inspired [Agent Skills](https://agentskills.io/) for coding agents. Yell the meme; give the agent an actual job.
+**“I’m tanking for everybody else.”**
 
-[中文](README.zh-CN.md) · [Quotes](#xqc-quotes) · [Meme sources](docs/MEME_ORIGINS.md)
+xQc got a foot pedal so he could yell at his agents hands-free. Still using a keyboard? We made you eight [Agent Skills](https://agentskills.io/).
 
 ## Install
 
@@ -16,14 +19,143 @@ Eight xQc-inspired [Agent Skills](https://agentskills.io/) for coding agents. Ye
 npx skills add wxshen-dev/xqc-skills
 ```
 
-Run it in your project, then try:
+Try this in your project.
 
 ```text
-Use swarm-it on this feature. Split independent work, keep the swarm
-under control, and bring back the finished changes.
+Use scold-them. You said you fixed login. I clicked Sign in.
+Guess what page I'm on. Show me where it breaks. No edits yet.
 ```
 
+<details>
+<summary>Manual install and other agents</summary>
+
+Copy a whole `skills/<name>/` folder, including `references/`, into `.claude/skills/` for Claude Code or `.agents/skills/` for Codex. Ask the agent to use that Skill by name. Other Agent Skills-compatible hosts may load the same files.
+
+</details>
+
+## xQc quotes
+
+<sub>Collected from viral xQc memes around the web. Edited for timing and clarity.</sub>
+
+### Claude, buddy. Sit down.
+
+> “Claude, listen. I consider you a friend at this point.”\
+> “What you have been cooking is lowkey shit.”
+
+Astra gets the promotion. Claude gets one last assignment.
+
+> “You pretty much have to fire yourself and give your job to her.”\
+> **“And I need you to do a smooth transition.”**\
+> *Astra starts answering.*\
+> **“NO, NOT YOU!”**
+
+### Setting boundaries with Astra
+
+> **xQc** “I have boundaries. And one of them is no longer hearing you say ‘I’ll check that.’”\
+> **Astra** “Yes, I’ll skip that phrase…”\
+> *28 seconds later*\
+> **Astra** “Let me check that.”
+
+### The entire Git workflow
+
+> “Whatever the fuck Git is. Do the Git thing. I don’t know what it is, but just do that.”
+
+By the next stream, he’s figured it out.
+
+> “I still don’t know what Git is, but Git worked.”
+
+### The Cars department
+
+> “A 6x6, two-door four-seater, no back seats, also fits friends.”\
+> **“I don’t give a fuck if you’re confused.”**
+
+His next assignment for the Cars team? Birds.
+
+### Generational prompter
+
+> “I want you to scold them.”\
+> “Get everybody back to work before I get really mad!”
+
+At one point the whole build stalls. He checks on the team. One of the agents is playing his game.
+
+### SWARM IT
+
+> “EVERY ‘SWARM’ FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?”
+
+The title of one of Claude’s chats…
+
+> **How to escape my owner**
+
+### How to tell if the agents are working
+
+> “My computer’s still running nicely, which means that you are not cooking.”\
+> *The stream drops frames.*\
+> **“Well, don’t cook too hard.”**
+
+One agent gets an eleven-hour shift. Turns out he didn’t know what `11h` meant.
+
+### Motivating the team
+
+He’s making a horror game. The AI gets the first scare.
+
+> “If I can’t sell the game, I can’t buy you tokens.”\
+> “You need this more than I do. Lock in.”
+
+A few days later, the AI tries to save him some money.
+
+> “Stop pocket watching my tokens.”\
+> **“I didn’t hire you to be my accountant.”**
+
+### One small detail
+
+Lauren joins the call to help him with his game.
+
+> **Lauren** “What is the fun part of your game?”\
+> **xQc** “The fun part. I didn’t think about that.”\
+> *Two minutes later*\
+> **xQc** “I forgot I’m making a game.”
+
+### The Promptvengers
+
+With engineers from two AI labs on the call, he asks how to become a prompt lord.
+
+> “Learn more words. Read a dictionary.”\
+> **“A DICTIONARY?!”**
+
+Lauren explains that skills are like your own spells. He opens Notepad.
+
+```text
+SPELLS
+ADMIN PANNEL
+REFFENCE
+IS IT FUN ??????????????????????
+```
+
+### The boss gets a job
+
+He does a dodge roll on webcam. A few minutes later he hits Shift, and the knight does *his roll*.
+
+Then Codex sends him a list of 35 moves to act out.
+
+> “It just feels demeaning that I’m a human and I’m working for the robot.”\
+> *He gets back in front of the camera.*\
+> **“Take one.”**
+
+### Whose job is it to write the code?
+
+> “You need to execute the code. That’s your job.”\
+> **“MY JOB IS TO WRITE SLOP PROMPTS.”**\
+> “Do your job. I’ll do my job.”
+
+### So what did the AI hallucinate?
+
+A game where you steal the moon and shoot three-pointers with it.
+
+> **xQc, after playing it** “On paper, it was playable.”
+
 ## The skill tree
+
+**SWARM IT. SCOLD THEM. MAKE NO MISTAKES.**
 
 | What you yell | Skill | What happens |
 | --- | --- | --- |
@@ -38,92 +170,8 @@ under control, and bring back the finished changes.
 
 Pick one. Combine them when the chaos calls for it. [Browse all eight](docs/SKILL_CATALOG.md).
 
-## xQc quotes
-
-<sub>Collected from around the web · [中文意译](README.zh-CN.md#xqc-语录合集)</sub>
-
-### Generational prompter
-
-> “Start mass swarming other chats for car designers.”\
-> “Okay, about the blueprints. Forget about that. Overcooked. Overcooked.”\
-> “I want you to scold them.”\
-> **“Get everybody back to work before I get really mad!”**
-
-### The dodge roll
-
-> “I’m gonna send you a video of what the roll should look like and you do that.”\
-> “The only thing the AI can’t do is act human.”\
-> “It’s glorious, brother!”\
-> “I’m working for the robot.”
-
-### Who writes the code?
-
-> “You need to execute the code. That’s your job.”\
-> **“MY JOB IS TO WRITE SLOP PROMPTS.”**\
-> “Do your job. I’ll do my job.”
-
-### Swarm it
-
-> “Zero knowledge, Zero lines of code.”\
-> “SWARM IT.”\
-> “MAKE NO MISTAKES.”\
-> “I’m overspending on useless prompts but I CANT STOP.”\
-> “EVERY ‘SWARM’ FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?”
-
-### The token economy
-
-> “Tibo loaded the tokens up. Maxed out.”\
-> “Since we’re juiced up, can we crank it up a notch?”\
-> “If I can’t sell the game, I can’t buy you tokens.”\
-> “You need this more than I do. Lock in.”
-
-### Dozens of agents to put arms on 75 guards
-
-> “PAUSE PAUSE PAUSE IT!”\
-> “Let’s swarm a little bit less, maybe.”\
-> “Also, just swarm everything that we’re doing.”
-
-### Reinventing the cloud
-
-> “I have more PCs downstairs.”\
-> “We need a data center, chat.”\
-> “What if I had those things run somewhere else and it runs the results back to main…”\
-> “Almost like a cloud.”
-
-### The loot box blind test
-
-> “I’m not saying you’re lying. Just prove that you’re not lying…”\
-> “I do owe you an apology. I wasn’t familiar with your game.”\
-> “I said I liked it. I lied just to see and test you.”\
-> “The Avengers are now assembled.”
-
-### Claude trains its replacement
-
-> “This is way above my pay grade.”\
-> “Don’t talk to me. Talk to him.”\
-> “NO, NOT YOU!”\
-> “Sorry, Maple. I’m talking to Claude.”
-
-### One more check
-
-> **xQc** “I have boundaries. And one of them is no longer hearing you say, ‘I’ll check that.’”\
-> *A minute later*\
-> **Astra** “I’ll check that.”\
-> **xQc** “No, no, no. You don’t have to check anything. I was talking to myself.”
-
-### Creative freedom
-
-> “Swarm, hallucinate and have some fun for once, man.”\
-> “This is your time.”\
-> “After that, you’re fired anyway.”
-
-<details>
-<summary>Manual install and other agents</summary>
-
-Copy a whole `skills/<name>/` folder, including `references/`, into `.claude/skills/` for Claude Code or `.agents/skills/` for Codex. Ask the agent to use that Skill by name. Other Agent Skills-compatible hosts may load the same files.
-
-</details>
-
 ---
 
-<sub>Unofficial fan project inspired by xQc coding memes. Not affiliated with or endorsed by xQc or any AI vendor. [MIT license](LICENSE) · [Source notes](docs/MEME_ORIGINS.md)</sub>
+**Built with rage, not code.**
+
+<sub>Unofficial fan project inspired by xQc coding memes. Not affiliated with or endorsed by xQc or any AI vendor. [MIT license](LICENSE)</sub>
